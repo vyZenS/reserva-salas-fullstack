@@ -73,11 +73,12 @@ INSERT IGNORE INTO tipo_usuario VALUES
 (3, 'Profesor'),
 (4, 'Administrativo');
 
+-- Contraseña de demostración para todos los usuarios demo: demo1234 (bcrypt)
 INSERT IGNORE INTO usuario VALUES
-(11111111, 'Alex', 'Admin', 'Demo', 'admin@demo.local', 'demo1234', 1, NULL),
-(22222222, 'Camila', 'Estudiante', 'Demo', 'estudiante@demo.local', 'demo1234', 2, NULL),
-(33333333, 'Diego', 'Docente', 'Demo', 'profesor@demo.local', 'demo1234', 3, NULL),
-(44444444, 'Sofía', 'Coordinación', 'Demo', 'administrativo@demo.local', 'demo1234', 4, NULL);
+(11111111, 'Alex', 'Admin', 'Demo', 'admin@demo.local', '$2b$10$K8vh2fePws2gS.mbco/cxuuMCon8oWMy8R72o.6ir8BVLAgalsb1W', 1, NULL),
+(22222222, 'Camila', 'Estudiante', 'Demo', 'estudiante@demo.local', '$2b$10$K8vh2fePws2gS.mbco/cxuuMCon8oWMy8R72o.6ir8BVLAgalsb1W', 2, NULL),
+(33333333, 'Diego', 'Docente', 'Demo', 'profesor@demo.local', '$2b$10$K8vh2fePws2gS.mbco/cxuuMCon8oWMy8R72o.6ir8BVLAgalsb1W', 3, NULL),
+(44444444, 'Sofía', 'Coordinación', 'Demo', 'administrativo@demo.local', '$2b$10$K8vh2fePws2gS.mbco/cxuuMCon8oWMy8R72o.6ir8BVLAgalsb1W', 4, NULL);
 
 INSERT IGNORE INTO sala VALUES
 (1, 'Sala 101', 30, 'Piso 1', 'Proyector, Wi-Fi, Pizarra acrílica', NULL, 1),

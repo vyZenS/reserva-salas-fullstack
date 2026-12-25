@@ -6,7 +6,8 @@ const DOMAINS = [
     'utalca.cl',
     'alumnos.utalca.cl',
     'gmail.com', // Para pruebas
-    'outlook.com' // Para pruebas
+    'outlook.com', // Para pruebas
+    'demo.local' // Cuentas de demostración local
 ];
 
 function Register() {
