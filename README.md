@@ -4,8 +4,6 @@ Plataforma web full-stack orientada a la gestión y reserva de salas de estudio 
 
 Incluye control de roles, validación de solapamiento de horarios mediante triggers en MySQL, exportación `.ics`, reportes administrativos en PDF, recordatorios automáticos por correo (`node-cron`) e integración opcional con **Google Calendar API v3** y **Microsoft Outlook / Graph API (MSAL)**.
 
-> Vista rápida de interfaz (versión frontend lite): [Demo en GitHub Pages](https://vyzens.github.io/reserva-salas/)
-
 ---
 
 ## Funcionalidades principales
