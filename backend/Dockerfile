@@ -16,4 +16,4 @@ COPY . .
 EXPOSE 3000
 
 # Iniciar el servidor
-CMD ["node", "start"]
+CMD ["node", "server.js"]
