@@ -6,19 +6,6 @@ Incluye control de roles, validación de solapamiento de horarios mediante trigg
 
 ---
 
-## Capturas de pantalla
-
-### Calendario Interactivo y Gestión de Reservas
-![Dashboard y Calendario](./docs/screenshots/dashboard.png)
-
-### Administración de Salas y Laboratorios
-![Gestión de Espacios](./docs/screenshots/admin_spaces.png)
-
-### Reportes Administrativos y Ocupación
-![Reportes Administrativos](./docs/screenshots/admin_reports.png)
-
----
-
 ## Funcionalidades principales
 
 - **Calendario interactivo:** vistas mensual, semanal y diaria con creación, edición y cancelación de reservas.
